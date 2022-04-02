@@ -1,0 +1,1 @@
+Run install.bat inside src/Tools/imdisk. after installation you can right click the files with .img extension and edit it in windows. if you finished your work, just right click the partition and unmount it, the files will be saved.
