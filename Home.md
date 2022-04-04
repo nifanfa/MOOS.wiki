@@ -1,1 +1,1 @@
-Welcome to the OS-Sharp wiki!
+Welcome to the Solution1 wiki!
