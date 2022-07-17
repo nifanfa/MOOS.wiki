@@ -19,5 +19,5 @@ Once ejected open your MOOS Project in **Visual Studio 2022** and click the VMwa
 ## Step 5
 Next you will see your files appear on the desktop. You are now finished and you can edit, mount, read, write and format the drive, thanks for reading, happy developing!
 
-Join our discord: https://discord.gg/WkzYFHMw
-Follow nifanfa on GitHub: https://github.com/nifanfa
+### Join our discord: https://discord.gg/WkzYFHMw
+### Follow nifanfa on GitHub: https://github.com/nifanfa
