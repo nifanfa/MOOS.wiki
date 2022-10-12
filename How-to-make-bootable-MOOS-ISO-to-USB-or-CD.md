@@ -17,5 +17,4 @@ Launch VS 2022 and open the .sln file, then once everything has loaded click the
 ![image](https://user-images.githubusercontent.com/80816207/179395669-3ad708d5-77bd-4e1e-9e82-af6b21da5419.png)
 Select MOOS on the build dropdown menu and click either QEMU or VMware, once done you can make changes to the code and keep building MOOS, Enjoy!
 
-### Join our discord: https://discord.gg/WkzYFHMw
-### Follow nifanfa on GitHub: https://github.com/nifanfa
+### Join our discord: https://discord.gg/uJstXbx8Pt
