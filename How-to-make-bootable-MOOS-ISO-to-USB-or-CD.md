@@ -6,7 +6,7 @@ The MOOS ISO is stored within the MOOS folder\bin\Kernel folder, there will be a
 Open up the rufus application in 3rd Party folder, newer versions of Rufus unfortunately will refuse to flash MOOS onto your USB, and select your USB in the drop down menu then drag the MOOS ISO location on your desktop to the Rufus app
 
 ### Step 3
-
+Select the format method and make it FAT32. The reason FAT32 is required is due to most BIOS's especially old BIOS's require 
 
 ## Step 4
 ![image](https://user-images.githubusercontent.com/80816207/179395587-895a450d-145a-45f7-841b-c5b5e05063c4.png)
