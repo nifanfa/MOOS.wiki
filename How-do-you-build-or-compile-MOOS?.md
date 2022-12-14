@@ -18,7 +18,13 @@ Click Install and it will start installing once finished reboot your PC
 Launch VS 2022 and open the .sln file, then once everything has loaded click the Build > Build Solution option
 
 ## Step 4
-![image](https://user-images.githubusercontent.com/80816207/179395669-3ad708d5-77bd-4e1e-9e82-af6b21da5419.png)
-Select MOOS on the build dropdown menu and click either QEMU or VMware, once done you can make changes to the code and keep building MOOS, Enjoy!
+![image](https://user-images.githubusercontent.com/54205437/207489605-e0a8c314-e027-4ff0-a840-0c9f23b1cdd8.png)  
+Press "Run.bat" to debug MOOS!  
+
+btw you can use vmware player to debug MOOS(Only for MOOS)  
+Edit launchSettings.json  
+![image](https://user-images.githubusercontent.com/54205437/207489774-bd474466-51e0-47ad-bbc7-1e1c09f7972c.png)  
+rename qemu to vmware  
+![image](https://user-images.githubusercontent.com/54205437/207489865-e7d911d1-39fa-4b8b-99ac-ead517448184.png)
 
 ### Join our discord: https://discord.gg/uJstXbx8Pt
