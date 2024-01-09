@@ -1,5 +1,7 @@
 To edit the files in the filesystem for MOOS you will need to have at least 100MB or more space on your drive
 
+# WARNING! THIS WIKI MAY BE OUTDATED
+
 ## Step 1
 ![image](https://user-images.githubusercontent.com/80816207/179394986-4ccc912d-5de7-49bc-a0b2-f6183f170a02.png)
 Go to where you downloaded MOOS and open the folder and go to the Tools folder, then go to grub2, this is our bootloader, the filesystem for MOOS is located within the bootloader, so go to boot > and double click initrd.vhd
