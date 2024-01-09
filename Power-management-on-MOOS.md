@@ -10,3 +10,5 @@ To shutdown the computer you will need to obviously need to decide where and whe
 
 # Restart/Reboot
 To reboot the computer you will need to obviously need to decide where and when you want the system to call the ACPI Reboot. In previous commits and releases to call reboot you had to use **ACPI.Restart()** but in later releases we did a clean up on some code so we changed the call to **Power.Reboot()** to make things easier
+# System Sleep
+This feature has not been implemented yet.
